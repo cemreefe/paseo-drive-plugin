@@ -1,0 +1,6 @@
+{
+  "id": "paseo-drive",
+  "name": "Paseo Drive",
+  "description": "Normal, Keep going, and Relentless modes with saved objectives, explicit completion, and delayed retries.",
+  "requirements": { "paseo": ">=0.18.1" }
+}
